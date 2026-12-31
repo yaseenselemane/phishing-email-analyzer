@@ -1,0 +1,20 @@
+Return-Path: <bounce@mailer.example.net>
+Authentication-Results: mx.example.org; spf=softfail smtp.mailfrom=mailer.example.net; dkim=none; dmarc=fail header.from=parcel-help.example
+From: "Parcel Point support@parcelpoint.example" <notice@parcel-help.example>
+Reply-To: collect@another-domain.example
+To: sam@example.org
+Subject: Final notice: your parcel is on hold
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b1"
+
+--b1
+Content-Type: text/html; charset="utf-8"
+
+<p>Pay the small customs fee within 24 hours to avoid cancellation.</p>
+<p><a href="http://203.0.113.50/pay">www.parcelpoint.example/track</a></p>
+--b1
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="invoice.pdf.html"
+
+(empty sample)
+--b1--

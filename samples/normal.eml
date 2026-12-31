@@ -1,0 +1,9 @@
+Return-Path: <news@mail.library.example>
+Authentication-Results: mx.example.org; spf=pass smtp.mailfrom=mail.library.example; dkim=pass; dmarc=pass header.from=library.example
+From: "City Library" <news@library.example>
+To: sam@example.org
+Subject: Your book is ready to collect
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<p>Your book is at the front desk. See <a href="https://www.library.example/hours">library.example/hours</a> for opening times.</p>
